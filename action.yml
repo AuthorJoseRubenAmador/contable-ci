@@ -1,0 +1,23 @@
+name: "Contable CI — Trial Balance Validator"
+description: "Validates an accounting trial balance (balance de comprobación) in CI: debits equal credits, required fields, account structure, and typed errors."
+author: "Jarvis"
+branding:
+  icon: "check-circle"
+  color: "green"
+
+inputs:
+  path:
+    description: "Path to the trial balance JSON file (relative to the repository root)."
+    required: true
+  strict:
+    description: "When 'true', warnings (unknown account codes outside the standard chart, class/type mismatches) fail the check. Any value other than 'true' is treated as non-strict."
+    required: false
+    default: "false"
+
+outputs:
+  result:
+    description: "JSON summary with ok, strict, file, errors, warnings, totals (debits, credits, difference) and account count."
+
+runs:
+  using: "node24"
+  main: "src/main.mjs"

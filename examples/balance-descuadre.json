@@ -1,0 +1,7 @@
+{
+  "company": "Acme Trading SRL",
+  "accounts": [
+    { "code": "1101", "name": "Caja", "debit": 1000, "credit": 0 },
+    { "code": "4101", "name": "Ventas", "debit": 0, "credit": 900 }
+  ]
+}

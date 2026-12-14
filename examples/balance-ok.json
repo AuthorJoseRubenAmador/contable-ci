@@ -1,0 +1,22 @@
+{
+  "company": "Acme Trading SRL",
+  "period": { "from": "2026-11-01", "to": "2026-11-30" },
+  "accounts": [
+    { "code": "1101", "name": "Caja", "type": "asset", "debit": 125000.75, "credit": 0 },
+    { "code": "1201", "name": "Clientes por cobrar", "type": "asset", "debit": 43000, "credit": 0 },
+    { "code": "2101", "name": "Proveedores", "type": "liability", "debit": 0, "credit": 28000.75 },
+    { "code": "3101", "name": "Capital social", "type": "equity", "debit": 0, "credit": 100000 },
+    { "code": "4101", "name": "Ventas", "type": "income", "debit": 0, "credit": 40000 },
+    { "code": "5101", "name": "Gastos de administración", "type": "expense", "debit": 40000, "credit": 0 },
+    { "code": "6101", "name": "Costo de ventas", "type": "cost", "debit": 50000, "credit": 0 },
+    { "code": "1102", "name": "Banco", "type": "asset", "debit": 10000, "credit": 0 },
+    { "code": "2102", "name": "Préstamo bancario", "type": "liability", "debit": 0, "credit": 80000 },
+    { "code": "5102", "name": "Nóminas", "type": "expense", "debit": 65000, "credit": 0 },
+    { "code": "4102", "name": "Ingresos financieros", "type": "income", "debit": 0, "credit": 10000 },
+    { "code": "6102", "name": "Costo financiero", "type": "cost", "debit": 5000, "credit": 0 },
+    { "code": "2103", "name": "ITBIS por pagar", "type": "liability", "debit": 0, "credit": 9499.75 },
+    { "code": "1103", "name": "Inventario", "type": "asset", "debit": 55000, "credit": 0 },
+    { "code": "4103", "name": "Ingresos por servicios", "type": "income", "debit": 0, "credit": 140500.25 },
+    { "code": "5103", "name": "Gastos de ventas", "type": "expense", "debit": 15000, "credit": 0 }
+  ]
+}

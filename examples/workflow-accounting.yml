@@ -1,0 +1,36 @@
+name: Accounting checks
+
+on:
+  push:
+    paths:
+      - "accounting/**"
+      - ".github/workflows/accounting.yml"
+  pull_request:
+    paths:
+      - "accounting/**"
+      - ".github/workflows/accounting.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  trial-balance:
+    name: Validate trial balance
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Validate trial balance
+        id: balance
+        # Replace OWNER/contable-ci with the published repository, e.g.
+        # use: your-org/contable-ci@v1
+        uses: OWNER/contable-ci@v1
+        with:
+          path: accounting/balance-2026-11.json
+          strict: "true"
+
+      - name: Show validation summary
+        run: |
+          echo "Validation result:"
+          echo '${{ steps.balance.outputs.result }}'
